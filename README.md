@@ -1,5 +1,9 @@
 # Artur Blaya
 
-Software engineer and tech lead focused on backend systems, product engineering, and AI integration.
+**Software engineer & tech lead** focused on backend systems, product engineering, and AI integration.
 
-[Portfolio](https://arturblaya.com/) · [LinkedIn](https://www.linkedin.com/in/artur-blaya-470726158/) · [Digital twin](https://twin.arturblaya.com/)
+My portfolio at [arturblaya.com](https://arturblaya.com/) includes an embedded [digital twin](https://twin.arturblaya.com/) you can ask about my experience, projects, and technical skills.
+
+[LinkedIn](https://www.linkedin.com/in/artur-blaya-470726158/)
+
+![GitHub profile views](https://komarev.com/ghpvc/?username=Arthurblaya&style=flat-square&color=245a9c)
